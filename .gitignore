@@ -1,0 +1,9 @@
+# Environment variables (NEVER commit credentials)
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
